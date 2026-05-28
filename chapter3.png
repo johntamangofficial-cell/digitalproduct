@@ -1,0 +1,27 @@
+import Hero from './components/Hero'
+import ProofStrip from './components/ProofStrip'
+import WhoSection from './components/WhoSection'
+import PainSection from './components/PainSection'
+import BookFeature from './components/BookFeature'
+import ChaptersSection from './components/ChaptersSection'
+import Testimonials from './components/Testimonials'
+import PriceSection from './components/PriceSection'
+import FinalBanner from './components/FinalBanner'
+import Footer from './components/Footer'
+
+export default function App() {
+  return (
+    <main className="bg-bg text-white overflow-x-hidden font-dm">
+      <Hero />
+      <ProofStrip />
+      <WhoSection />
+      <PainSection />
+      <BookFeature />
+      <ChaptersSection />
+      <Testimonials />
+      <PriceSection />
+      <FinalBanner />
+      <Footer />
+    </main>
+  )
+}

@@ -1,0 +1,85 @@
+# Disappear & Comeback Unrecognized — Landing Page
+
+A high-converting ebook sales landing page built with **Vite + React + TypeScript + Tailwind CSS**.
+
+## 🚀 Quick Start
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:5173](http://localhost:5173)
+
+## 📦 Build for Production
+
+```bash
+npm run build
+npm run preview
+```
+
+## ▲ Deploy to Vercel
+
+1. Push this repo to GitHub
+2. Go to [vercel.com](https://vercel.com) → New Project
+3. Import your GitHub repo
+4. Vercel auto-detects Vite — click **Deploy**
+
+No environment variables needed.
+
+## 🗂️ Project Structure
+
+```
+unrecognized-landing/
+├── public/
+│   └── favicon.svg
+├── src/
+│   ├── assets/
+│   │   └── images.ts          # All images as base64 exports
+│   ├── components/
+│   │   ├── FadeIn.tsx          # Scroll-triggered fade animation
+│   │   ├── CtaButton.tsx       # Reusable CTA button → checkout
+│   │   ├── SectionLabel.tsx    # Blue uppercase label
+│   │   ├── SectionTitle.tsx    # Bebas Neue section heading
+│   │   ├── Hero.tsx
+│   │   ├── ProofStrip.tsx
+│   │   ├── WhoSection.tsx
+│   │   ├── PainSection.tsx
+│   │   ├── BookFeature.tsx
+│   │   ├── ChaptersSection.tsx
+│   │   ├── Testimonials.tsx
+│   │   ├── PriceSection.tsx
+│   │   ├── FinalBanner.tsx
+│   │   └── Footer.tsx
+│   ├── hooks/
+│   │   ├── useFadeIn.ts        # IntersectionObserver hook
+│   │   └── useHover.ts         # Hover state hook
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── index.css              # Tailwind base + global styles
+├── index.html
+├── package.json
+├── vite.config.ts
+├── tsconfig.json
+├── tailwind.config.js
+└── postcss.config.js
+```
+
+## 🔗 Checkout Link
+
+All CTA buttons point to:
+```
+https://whop.com/checkout/plan_WM9DeIpiSbeTy
+```
+
+To update, change the `CHECKOUT` constant in:
+- `src/components/CtaButton.tsx`
+- `src/components/Footer.tsx`
+
+## 🛠️ Tech Stack
+
+- [Vite 5](https://vitejs.dev/)
+- [React 18](https://react.dev/)
+- [TypeScript 5](https://www.typescriptlang.org/)
+- [Tailwind CSS 3](https://tailwindcss.com/)
+- Google Fonts: Bebas Neue, DM Sans, Playfair Display
